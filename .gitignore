@@ -1,0 +1,19 @@
+# General
+.DS_Store
+
+# Node.js
+node_modules/
+dist/
+coverage/
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Foundry
+broadcast/
+cache/
+out/
+abi/
